@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-04T18:41:43+01:00",
+ "generated_at": "2026-12-05T01:35:22+01:00",
  "events": [
+  {
+   "id": "90a9a71bbc956497-0",
+   "type": "annonce",
+   "date": "2026-12-05",
+   "window": "08:00 – 13:00",
+   "gov": "Sousse",
+   "zone": "Sousse",
+   "source": "https://www.webdo.tn/fr/actualite/regions/sousse-la-steg-annonce-deux-matinees-de-coupures-delectricite-les-5-et-6-decembre/408185/",
+   "title": "Sousse : La STEG annonce deux matinées de coupures d’électricité les 5 et 6 décembre",
+   "scraped_at": "2026-12-05T01:35:18+01:00",
+   "lat": 35.82883,
+   "lng": 10.64053,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "90a9a71bbc956497-1",
+   "type": "annonce",
+   "date": "2026-12-05",
+   "window": "08:00 – 13:00",
+   "gov": "Tunis",
+   "zone": "Kram",
+   "source": "https://www.webdo.tn/fr/actualite/regions/sousse-la-steg-annonce-deux-matinees-de-coupures-delectricite-les-5-et-6-decembre/408185/",
+   "title": "Sousse : La STEG annonce deux matinées de coupures d’électricité les 5 et 6 décembre",
+   "scraped_at": "2026-12-05T01:35:18+01:00",
+   "lat": 36.848,
+   "lng": 10.29436,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "90a9a71bbc956497-2",
+   "type": "annonce",
+   "date": "2026-12-05",
+   "window": "08:00 – 13:00",
+   "gov": "Sfax",
+   "zone": "Sfax",
+   "source": "https://www.webdo.tn/fr/actualite/regions/sousse-la-steg-annonce-deux-matinees-de-coupures-delectricite-les-5-et-6-decembre/408185/",
+   "title": "Sousse : La STEG annonce deux matinées de coupures d’électricité les 5 et 6 décembre",
+   "scraped_at": "2026-12-05T01:35:18+01:00",
+   "lat": 34.73944,
+   "lng": 10.7604,
+   "geo_precision": "zone"
+  },
   {
    "id": "e2ece965c5ad44c4-0",
    "type": "annonce",
@@ -307,62 +349,6 @@
    "scraped_at": "2026-11-25T13:03:08+01:00",
    "lat": 34.73944,
    "lng": 10.7604,
-   "geo_precision": "zone"
-  },
-  {
-   "id": "0f7637a1aa1dff50-0",
-   "type": "annonce",
-   "date": "2026-11-20",
-   "window": "horaire non précisé",
-   "gov": "Manouba",
-   "zone": "Borj El Amri",
-   "source": "https://www.webdo.tn/fr/actualite/national/coupures-delectricite-74-des-entreprises-exportatrices-ont-perdu-de-la-production/407494/",
-   "title": "Coupures d’électricité : 74% des entreprises exportatrices ont perdu de la production",
-   "scraped_at": "2026-11-20T18:08:39+01:00",
-   "lat": 36.71297,
-   "lng": 9.88303,
-   "geo_precision": "zone"
-  },
-  {
-   "id": "0f7637a1aa1dff50-1",
-   "type": "annonce",
-   "date": "2026-11-20",
-   "window": "horaire non précisé",
-   "gov": "Sfax",
-   "zone": "Sfax",
-   "source": "https://www.webdo.tn/fr/actualite/national/coupures-delectricite-74-des-entreprises-exportatrices-ont-perdu-de-la-production/407494/",
-   "title": "Coupures d’électricité : 74% des entreprises exportatrices ont perdu de la production",
-   "scraped_at": "2026-11-20T18:08:39+01:00",
-   "lat": 34.73944,
-   "lng": 10.7604,
-   "geo_precision": "zone"
-  },
-  {
-   "id": "0f7637a1aa1dff50-2",
-   "type": "annonce",
-   "date": "2026-11-20",
-   "window": "horaire non précisé",
-   "gov": "Tunis",
-   "zone": "Ain Zaghouan",
-   "source": "https://www.webdo.tn/fr/actualite/national/coupures-delectricite-74-des-entreprises-exportatrices-ont-perdu-de-la-production/407494/",
-   "title": "Coupures d’électricité : 74% des entreprises exportatrices ont perdu de la production",
-   "scraped_at": "2026-11-20T18:08:39+01:00",
-   "lat": 36.85483,
-   "lng": 10.28476,
-   "geo_precision": "zone"
-  },
-  {
-   "id": "0f7637a1aa1dff50-3",
-   "type": "annonce",
-   "date": "2026-11-20",
-   "window": "horaire non précisé",
-   "gov": "Zaghouan",
-   "zone": "Zaghouan",
-   "source": "https://www.webdo.tn/fr/actualite/national/coupures-delectricite-74-des-entreprises-exportatrices-ont-perdu-de-la-production/407494/",
-   "title": "Coupures d’électricité : 74% des entreprises exportatrices ont perdu de la production",
-   "scraped_at": "2026-11-20T18:08:39+01:00",
-   "lat": 36.39948,
-   "lng": 10.14463,
    "geo_precision": "zone"
   }
  ]
