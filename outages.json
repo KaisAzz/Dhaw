@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T20:59:02+01:00",
+ "generated_at": "2026-12-11T11:03:46+01:00",
  "events": [
   {
    "id": "90a9a71bbc956497-0",
@@ -251,48 +251,6 @@
    "scraped_at": "2026-11-27T15:39:08+01:00",
    "lat": 36.85481,
    "lng": 10.33099,
-   "geo_precision": "zone"
-  },
-  {
-   "id": "81e6a27149ab8508-0",
-   "type": "annonce",
-   "date": "2026-11-26",
-   "window": "09:00 – 14:00",
-   "gov": "Médenine",
-   "zone": "Djerba",
-   "source": "https://www.lapresse.tn/2026/11/25/a-partir-de-demain-des-coupures-delectricite-prevues-dans-ces-zones/",
-   "title": "A partir de demain : des coupures d’électricité prévues dans ces zones",
-   "scraped_at": "2026-11-25T13:03:10+01:00",
-   "lat": 33.7736,
-   "lng": 10.88619,
-   "geo_precision": "zone"
-  },
-  {
-   "id": "81e6a27149ab8508-1",
-   "type": "annonce",
-   "date": "2026-11-26",
-   "window": "09:00 – 14:00",
-   "gov": "Zaghouan",
-   "zone": "Nadhour",
-   "source": "https://www.lapresse.tn/2026/11/25/a-partir-de-demain-des-coupures-delectricite-prevues-dans-ces-zones/",
-   "title": "A partir de demain : des coupures d’électricité prévues dans ces zones",
-   "scraped_at": "2026-11-25T13:03:10+01:00",
-   "lat": 36.11173,
-   "lng": 9.98976,
-   "geo_precision": "zone"
-  },
-  {
-   "id": "81e6a27149ab8508-2",
-   "type": "annonce",
-   "date": "2026-11-26",
-   "window": "09:00 – 14:00",
-   "gov": "Bizerte",
-   "zone": "Bizerte",
-   "source": "https://www.lapresse.tn/2026/11/25/a-partir-de-demain-des-coupures-delectricite-prevues-dans-ces-zones/",
-   "title": "A partir de demain : des coupures d’électricité prévues dans ces zones",
-   "scraped_at": "2026-11-25T13:03:10+01:00",
-   "lat": 37.27209,
-   "lng": 9.87086,
    "geo_precision": "zone"
   }
  ]
