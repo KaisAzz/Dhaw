@@ -1263,5 +1263,10 @@
   "lat": 35.90344,
   "lng": 10.24393,
   "precision": "zone"
+ },
+ "Raoued|Ariana": {
+  "lat": 36.9536,
+  "lng": 10.18919,
+  "precision": "zone"
  }
 }
