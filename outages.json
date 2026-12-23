@@ -1,6 +1,62 @@
 {
- "generated_at": "2026-12-23T01:59:10+01:00",
+ "generated_at": "2026-12-23T08:02:55+01:00",
  "events": [
+  {
+   "id": "5a3d14afb74b338b-0",
+   "type": "delestage",
+   "date": "2026-12-23",
+   "window": "horaire non précisé",
+   "gov": "Manouba",
+   "zone": "Borj El Amri",
+   "source": "https://www.webdo.tn/fr/actualite/national/electricite-le-delestage-sannonce-inevitable-durant-les-etes-2027-et-2028/410071/",
+   "title": "Électricité : Le délestage s’annonce inévitable durant les étés 2027 et 2028",
+   "scraped_at": "2026-12-23T08:02:37+01:00",
+   "lat": 36.71297,
+   "lng": 9.88303,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "5a3d14afb74b338b-1",
+   "type": "delestage",
+   "date": "2026-12-23",
+   "window": "horaire non précisé",
+   "gov": "Bizerte",
+   "zone": "Mateur",
+   "source": "https://www.webdo.tn/fr/actualite/national/electricite-le-delestage-sannonce-inevitable-durant-les-etes-2027-et-2028/410071/",
+   "title": "Électricité : Le délestage s’annonce inévitable durant les étés 2027 et 2028",
+   "scraped_at": "2026-12-23T08:02:37+01:00",
+   "lat": 37.0386,
+   "lng": 9.6677,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "5a3d14afb74b338b-2",
+   "type": "delestage",
+   "date": "2026-12-23",
+   "window": "horaire non précisé",
+   "gov": "Médenine",
+   "zone": "Ben Guerdane",
+   "source": "https://www.webdo.tn/fr/actualite/national/electricite-le-delestage-sannonce-inevitable-durant-les-etes-2027-et-2028/410071/",
+   "title": "Électricité : Le délestage s’annonce inévitable durant les étés 2027 et 2028",
+   "scraped_at": "2026-12-23T08:02:37+01:00",
+   "lat": 33.14032,
+   "lng": 11.21701,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "5a3d14afb74b338b-3",
+   "type": "delestage",
+   "date": "2026-12-23",
+   "window": "horaire non précisé",
+   "gov": "Sfax",
+   "zone": "Sfax",
+   "source": "https://www.webdo.tn/fr/actualite/national/electricite-le-delestage-sannonce-inevitable-durant-les-etes-2027-et-2028/410071/",
+   "title": "Électricité : Le délestage s’annonce inévitable durant les étés 2027 et 2028",
+   "scraped_at": "2026-12-23T08:02:37+01:00",
+   "lat": 34.73944,
+   "lng": 10.7604,
+   "geo_precision": "zone"
+  },
   {
    "id": "56b3d077637fa20c-0",
    "type": "annonce",
