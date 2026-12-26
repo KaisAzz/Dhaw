@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-26T07:27:39+01:00",
+ "generated_at": "2026-12-26T14:36:33+01:00",
  "events": [
+  {
+   "id": "2257f9f8eb1897fb-0",
+   "type": "planifiee",
+   "date": "2026-12-27",
+   "window": "08:00 – 14:00",
+   "gov": "Kairouan",
+   "zone": "Kairouan",
+   "source": "https://www.tunisienumerique.com/kairouan-coupure-delectricite-programmee-ce-weekend-voici-les-zones-concernees/",
+   "title": "Kairouan : Coupure d'électricité programmée ce weekend, voici les zones concernées",
+   "scraped_at": "2026-12-26T14:36:32+01:00",
+   "lat": 35.67101,
+   "lng": 10.10062,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "2257f9f8eb1897fb-1",
+   "type": "planifiee",
+   "date": "2026-12-27",
+   "window": "08:00 – 14:00",
+   "gov": "Monastir",
+   "zone": "Monastir",
+   "source": "https://www.tunisienumerique.com/kairouan-coupure-delectricite-programmee-ce-weekend-voici-les-zones-concernees/",
+   "title": "Kairouan : Coupure d'électricité programmée ce weekend, voici les zones concernées",
+   "scraped_at": "2026-12-26T14:36:32+01:00",
+   "lat": 35.77076,
+   "lng": 10.82805,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "2257f9f8eb1897fb-2",
+   "type": "planifiee",
+   "date": "2026-12-27",
+   "window": "08:00 – 14:00",
+   "gov": "Sfax",
+   "zone": "Sfax",
+   "source": "https://www.tunisienumerique.com/kairouan-coupure-delectricite-programmee-ce-weekend-voici-les-zones-concernees/",
+   "title": "Kairouan : Coupure d'électricité programmée ce weekend, voici les zones concernées",
+   "scraped_at": "2026-12-26T14:36:32+01:00",
+   "lat": 34.73944,
+   "lng": 10.7604,
+   "geo_precision": "zone"
+  },
   {
    "id": "a32b7a3060cb770f-0",
    "type": "annonce",
@@ -97,6 +139,48 @@
    "scraped_at": "2026-12-25T21:28:34+01:00",
    "lat": 34.73944,
    "lng": 10.7604,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "d479ad7a0ad482be-0",
+   "type": "delestage",
+   "date": "2026-12-26",
+   "window": "horaire non précisé",
+   "gov": "Sousse",
+   "zone": "Sousse",
+   "source": "https://www.lapresse.tn/2026/12/26/delestage-electrique-a-lete-2027-a-chaque-region-sa-part-des-eventuelles-coupures/",
+   "title": "Délestage électrique à l’été 2027 : à chaque région sa part des éventuelles coupures ?",
+   "scraped_at": "2026-12-26T14:36:31+01:00",
+   "lat": 35.82883,
+   "lng": 10.64053,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "d479ad7a0ad482be-1",
+   "type": "delestage",
+   "date": "2026-12-26",
+   "window": "horaire non précisé",
+   "gov": "Jendouba",
+   "zone": "Tabarka",
+   "source": "https://www.lapresse.tn/2026/12/26/delestage-electrique-a-lete-2027-a-chaque-region-sa-part-des-eventuelles-coupures/",
+   "title": "Délestage électrique à l’été 2027 : à chaque région sa part des éventuelles coupures ?",
+   "scraped_at": "2026-12-26T14:36:31+01:00",
+   "lat": 36.95456,
+   "lng": 8.75738,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "d479ad7a0ad482be-2",
+   "type": "delestage",
+   "date": "2026-12-26",
+   "window": "horaire non précisé",
+   "gov": "Médenine",
+   "zone": "Ben Guerdane",
+   "source": "https://www.lapresse.tn/2026/12/26/delestage-electrique-a-lete-2027-a-chaque-region-sa-part-des-eventuelles-coupures/",
+   "title": "Délestage électrique à l’été 2027 : à chaque région sa part des éventuelles coupures ?",
+   "scraped_at": "2026-12-26T14:36:31+01:00",
+   "lat": 33.14032,
+   "lng": 11.21701,
    "geo_precision": "zone"
   },
   {
