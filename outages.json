@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T21:53:00+01:00",
+ "generated_at": "2026-12-28T01:32:47+01:00",
  "events": [
   {
    "id": "2257f9f8eb1897fb-0",
@@ -69,6 +69,62 @@
    "scraped_at": "2026-12-27T10:10:31+01:00",
    "lat": 34.73944,
    "lng": 10.7604,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "c120f15e1c715693-0",
+   "type": "annonce",
+   "date": "2026-12-27",
+   "window": "horaire non précisé",
+   "gov": "Monastir",
+   "zone": "Monastir",
+   "source": "https://www.tunisienumerique.com/ter-stegen-vers-un-retour-au-barca-des-lete-prochain/",
+   "title": "Ter Stegen vers un retour au Barça dès l’été prochain ?",
+   "scraped_at": "2026-12-28T01:32:46+01:00",
+   "lat": 35.77076,
+   "lng": 10.82805,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "c120f15e1c715693-1",
+   "type": "annonce",
+   "date": "2026-12-27",
+   "window": "horaire non précisé",
+   "gov": "Sfax",
+   "zone": "Sfax",
+   "source": "https://www.tunisienumerique.com/ter-stegen-vers-un-retour-au-barca-des-lete-prochain/",
+   "title": "Ter Stegen vers un retour au Barça dès l’été prochain ?",
+   "scraped_at": "2026-12-28T01:32:46+01:00",
+   "lat": 34.73944,
+   "lng": 10.7604,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "c120f15e1c715693-2",
+   "type": "annonce",
+   "date": "2026-12-27",
+   "window": "horaire non précisé",
+   "gov": "Kairouan",
+   "zone": "Kairouan",
+   "source": "https://www.tunisienumerique.com/ter-stegen-vers-un-retour-au-barca-des-lete-prochain/",
+   "title": "Ter Stegen vers un retour au Barça dès l’été prochain ?",
+   "scraped_at": "2026-12-28T01:32:46+01:00",
+   "lat": 35.67101,
+   "lng": 10.10062,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "c120f15e1c715693-3",
+   "type": "annonce",
+   "date": "2026-12-27",
+   "window": "horaire non précisé",
+   "gov": "Sousse",
+   "zone": "Sousse",
+   "source": "https://www.tunisienumerique.com/ter-stegen-vers-un-retour-au-barca-des-lete-prochain/",
+   "title": "Ter Stegen vers un retour au Barça dès l’été prochain ?",
+   "scraped_at": "2026-12-28T01:32:46+01:00",
+   "lat": 35.82883,
+   "lng": 10.64053,
    "geo_precision": "zone"
   },
   {
