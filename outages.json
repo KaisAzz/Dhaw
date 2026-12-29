@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:41:12+01:00",
+ "generated_at": "2026-12-30T00:01:58+01:00",
  "events": [
   {
    "id": "24367a0c617a3643-0",
@@ -347,6 +347,34 @@
    "source": "https://www.tunisienumerique.com/steg-deux-prets-de-30-millions-de-dollars-et-43-millions-deuros-a-lexamen-au-parlement/",
    "title": "STEG : deux prêts de 30 millions de dollars et 43 millions d’euros à l’examen au Parlement",
    "scraped_at": "2026-12-29T18:41:11+01:00",
+   "lat": 36.46151,
+   "lng": 9.24262,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "6d7dd0b3007637a1-0",
+   "type": "annonce",
+   "date": "2026-12-29",
+   "window": "horaire non précisé",
+   "gov": "Béja",
+   "zone": "Beja",
+   "source": "https://www.tunisienumerique.com/arp-un-pret-de-93-md-pour-la-steg/",
+   "title": "ARP : un prêt de 93 MD pour la STEG",
+   "scraped_at": "2026-12-30T00:01:58+01:00",
+   "lat": 36.72368,
+   "lng": 9.18538,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "6d7dd0b3007637a1-1",
+   "type": "annonce",
+   "date": "2026-12-29",
+   "window": "horaire non précisé",
+   "gov": "Béja",
+   "zone": "Teboursouk",
+   "source": "https://www.tunisienumerique.com/arp-un-pret-de-93-md-pour-la-steg/",
+   "title": "ARP : un prêt de 93 MD pour la STEG",
+   "scraped_at": "2026-12-30T00:01:58+01:00",
    "lat": 36.46151,
    "lng": 9.24262,
    "geo_precision": "zone"
