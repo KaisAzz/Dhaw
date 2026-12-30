@@ -1,6 +1,62 @@
 {
- "generated_at": "2026-12-30T04:36:49+01:00",
+ "generated_at": "2026-12-30T12:31:01+01:00",
  "events": [
+  {
+   "id": "3c10cb3579fcaff0-0",
+   "type": "annonce",
+   "date": "2026-12-31",
+   "window": "horaire non précisé",
+   "gov": "Nabeul",
+   "zone": "Grombalia",
+   "source": "https://www.tunisienumerique.com/steg-larp-examine-un-financement-de-456-millions-deuros-pour-la-ligne-grombalia-kondar/",
+   "title": "STEG : l’ARP examine un financement de 45,6 millions d’euros pour la ligne Grombalia-Kondar",
+   "scraped_at": "2026-12-30T12:31:00+01:00",
+   "lat": 36.59842,
+   "lng": 10.49904,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "3c10cb3579fcaff0-1",
+   "type": "annonce",
+   "date": "2026-12-31",
+   "window": "horaire non précisé",
+   "gov": "Sousse",
+   "zone": "Kondar",
+   "source": "https://www.tunisienumerique.com/steg-larp-examine-un-financement-de-456-millions-deuros-pour-la-ligne-grombalia-kondar/",
+   "title": "STEG : l’ARP examine un financement de 45,6 millions d’euros pour la ligne Grombalia-Kondar",
+   "scraped_at": "2026-12-30T12:31:00+01:00",
+   "lat": 35.90344,
+   "lng": 10.24393,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "3c10cb3579fcaff0-2",
+   "type": "annonce",
+   "date": "2026-12-31",
+   "window": "horaire non précisé",
+   "gov": "Monastir",
+   "zone": "Monastir",
+   "source": "https://www.tunisienumerique.com/steg-larp-examine-un-financement-de-456-millions-deuros-pour-la-ligne-grombalia-kondar/",
+   "title": "STEG : l’ARP examine un financement de 45,6 millions d’euros pour la ligne Grombalia-Kondar",
+   "scraped_at": "2026-12-30T12:31:00+01:00",
+   "lat": 35.77076,
+   "lng": 10.82805,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "3c10cb3579fcaff0-3",
+   "type": "annonce",
+   "date": "2026-12-31",
+   "window": "horaire non précisé",
+   "gov": "Nabeul",
+   "zone": "Nabeul",
+   "source": "https://www.tunisienumerique.com/steg-larp-examine-un-financement-de-456-millions-deuros-pour-la-ligne-grombalia-kondar/",
+   "title": "STEG : l’ARP examine un financement de 45,6 millions d’euros pour la ligne Grombalia-Kondar",
+   "scraped_at": "2026-12-30T12:31:00+01:00",
+   "lat": 36.45129,
+   "lng": 10.73559,
+   "geo_precision": "zone"
+  },
   {
    "id": "24367a0c617a3643-0",
    "type": "annonce",
