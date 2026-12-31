@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T08:01:06+01:00",
+ "generated_at": "2026-12-31T16:35:09+01:00",
  "events": [
   {
    "id": "3c10cb3579fcaff0-0",
@@ -55,6 +55,34 @@
    "scraped_at": "2026-12-30T12:31:00+01:00",
    "lat": 36.45129,
    "lng": 10.73559,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "b13ae7cb39a17b40-0",
+   "type": "annonce",
+   "date": "2026-12-31",
+   "window": "horaire non précisé",
+   "gov": "Nabeul",
+   "zone": "Nabeul",
+   "source": "https://www.tunisienumerique.com/steg-international-services-20-ans-dactivite-plus-de-300-millions-de-dinars-de-chiffre-daffaires-et-une-presence-dans-plus-de-20-pays-africains/",
+   "title": "STEG International Services : 20 ans d’activité, plus de 300 millions de dinars de chiffre d’affaires et une présence dans plus de 20 pays africains",
+   "scraped_at": "2026-12-31T16:35:08+01:00",
+   "lat": 36.45129,
+   "lng": 10.73559,
+   "geo_precision": "zone"
+  },
+  {
+   "id": "b13ae7cb39a17b40-1",
+   "type": "annonce",
+   "date": "2026-12-31",
+   "window": "horaire non précisé",
+   "gov": "Sfax",
+   "zone": "Sfax",
+   "source": "https://www.tunisienumerique.com/steg-international-services-20-ans-dactivite-plus-de-300-millions-de-dinars-de-chiffre-daffaires-et-une-presence-dans-plus-de-20-pays-africains/",
+   "title": "STEG International Services : 20 ans d’activité, plus de 300 millions de dinars de chiffre d’affaires et une présence dans plus de 20 pays africains",
+   "scraped_at": "2026-12-31T16:35:08+01:00",
+   "lat": 34.73944,
+   "lng": 10.7604,
    "geo_precision": "zone"
   },
   {
